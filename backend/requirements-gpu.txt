@@ -1,0 +1,8 @@
+# GPU Worker Dependencies (NVIDIA T4 / A10G / RTX with NVENC)
+-r requirements.txt
+faster-whisper>=1.0.3
+whisperx>=3.1.5
+torch>=2.3.0
+torchaudio>=2.3.0
+mediapipe>=0.10.14
+

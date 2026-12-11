@@ -1,0 +1,11 @@
+{
+  "name": "auto-clipper-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/dev.mjs",
+    "backend": "backend\\.venv\\Scripts\\uvicorn app.main:app --app-dir backend --reload --port 8000",
+    "frontend": "npm --prefix frontend start"
+  }
+}
+
